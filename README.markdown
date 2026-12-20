@@ -1,11 +1,11 @@
 # Game Boy Cartridge
 This fork relies heavily on the great work by Joonas Javanainen (gekkio). Give the author a visit at either [github.com/Gekkio/gb-hardware](https://github.com/Gekkio/gb-hardware) or [gekkio.fi](https://gekkio.fi)
 
-It currently only expands the GB-CART-256K-A part to a hardware version of the MBC-5 mapper and intents set GBCART32K-A for a TSOP32 surface mount chip.
+It currently only expands the GB-CART-256K-A part to a hardware version of the MBC-5 mapper and intents in the the future to create a GBCART32K-A for a TSOP32 surface mount.
 
 All errors and mistakes in this fork are mine and mine alone.
 
-Licensed under Creative Commons Attribution 4.0 International.
+Licensed under Creative Commons Attribution 4.0 International by Pascal Zaugg. When building upon this please always mention the original author Joonas Javanainen as well!
 
 ## GB-CART32K-A
 
