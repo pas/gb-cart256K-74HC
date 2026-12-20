@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Gekkio_Connector_Specialized")(type "KiCad")(uri "${KIPRJMOD}/libs/Gekkio_Connector_Specialized.kicad_sym")(options "")(descr "Extracted from GB-CART256K-A v1.2 by Gekkio (CC BY 4.0), https://gekkio.fi"))
+  (lib (name "Gekkio_Memory_Flash")(type "KiCad")(uri "${KIPRJMOD}/libs/Gekkio_Memory_Flash.kicad_sym")(options "")(descr "Extracted from GB-CART256K-A v1.2 by Gekkio (CC BY 4.0), https://gekkio.fi"))
+)
